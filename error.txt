@@ -1,0 +1,18 @@
+// 1. Unexpected characters
+int @user_id = 500;
+float #weight = 70.5;
+
+// 2. Malformed numbers (The double-dot trap)
+float bad_pi = 3.14.15;
+float naked_dot = 5.;
+
+// 3. Logic errors (Lone exclamation)
+if (x ! y) { 
+    return 0; 
+}
+
+// 4. The Infinite Tunnel (Unterminated string)
+return "This string never ends;
+
+/* This comment never closes
+   The lexer will fall into the void here

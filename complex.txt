@@ -1,0 +1,24 @@
+/* * LiteBuild-PC Diagnostic Tools
+ * Author: AU Student
+ * Purpose: Testing nested loop complexity
+ */
+
+int cpu_temp = 45;
+int fan_speed = 2000;
+float voltage = 1.2;
+
+while (cpu_temp <= 85) {
+    cpu_temp = cpu_temp + 5; // Simulating load
+    
+    if (cpu_temp > 70) {
+        fan_speed = 4000;
+        if (voltage >= 1.5) {
+            return "Critical: Overvolt detected";
+        }
+    } else {
+        // Normal operating conditions
+        int status_code = 200;
+    }
+}
+
+return "Success: Diagnostic Complete";

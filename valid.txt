@@ -1,0 +1,19 @@
+﻿int count = 10;
+float price = 99.95;
+int is_ready = true;
+
+/* Checking the inventory system */
+while (count >= 1) {
+    if (count == 5) {
+        price = price / 2;
+    } else {
+        price = price - 1.0;
+    }
+    count = count - 1;
+}
+
+if (price < 50.0 != false) {
+    return true;
+}
+
+return false;
